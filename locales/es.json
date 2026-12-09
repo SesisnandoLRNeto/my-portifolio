@@ -150,7 +150,7 @@
       "intro": "El proceso judicial digital, también llamado proceso virtual o electrónico, puede definirse como un sistema informático que reproduce todo el procedimiento judicial en formato electrónico, reemplazando el registro en papel de los actos procesales por el almacenamiento y la gestión de los expedientes en formato digital.",
       "role": "Desarrollador Staff",
       "stack": "Java",
-      "lead": "Trabajo con un sistema heredado que está pasando por una migración completa de tecnologías para estar a la altura de las aplicaciones modernas.",
+      "lead": "Trabajé con un sistema heredado que estaba pasando por una migración completa de tecnologías para estar a la altura de las aplicaciones modernas.",
       "sections": [
         {
           "title": "Java",
@@ -162,7 +162,7 @@
         "role": "Desarrollador Colaborador",
         "org": "Tribunal de Justicia de Amazonas (TJAM)",
         "summary": [
-          "Contribuyo a PROJUDI, el sistema de proceso judicial electrónico del Tribunal de Justicia de Amazonas, durante su migración a tecnologías modernas."
+          "Contribuí a PROJUDI, el sistema de proceso judicial electrónico del Tribunal de Justicia de Amazonas, durante su migración a tecnologías modernas."
         ],
         "technologies": "Java."
       }

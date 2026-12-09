@@ -37,7 +37,7 @@ const entries = [
   { key: "eldoradoSenior", start: "2023", end: "2025", type: "work" },
   { key: "ingresse", start: "2024", type: "work" },
   { key: "protexxa", start: "2024", end: "2026", type: "work" },
-  { key: "tjam", start: "2025", end: "present", type: "work", current: true },
+  { key: "tjam", start: "2025", end: "2026", type: "work" },
   { key: "appen", start: "2026", end: "present", type: "work", current: true }
 ]
 
