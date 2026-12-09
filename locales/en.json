@@ -410,6 +410,52 @@
         ],
         "note": "The code is public on GitHub but has no license yet: it is a personal tool, not an open source product."
       },
+      "arcade-adventure": {
+        "goal": "A pixel dungeon game that turns each finished Guild quest into questions about the code change.",
+        "motivation": "When agents write the code, it is easy to merge a change you never really understood. Arcade turns each finished quest into a short dungeon: you walk the rooms, meet foes and answer questions about why the change exists, what it covers, how it is tested and what it merged. It only reads Guild's files and never blocks a merge.",
+        "goals": [
+          "Five rooms per quest: why, scope, tests, rules and the merge",
+          "Answers shown as animated trading cards with context, effect and clue",
+          "Four hero classes, each with a small skill",
+          "Wild questions in the fog bring back the ones you missed",
+          "Saved progress with levels and score"
+        ],
+        "images": [
+          "Pixel dungeon map: the hero meets a goblin in the plan hall (fake data)",
+          "Battle with the Fog Wraith: three answer cards with context, effect and clue (fake data)",
+          "Pick your hero: four classes and a small look editor"
+        ]
+      },
+      "detective": {
+        "goal": "A mystery game where you find the root cause of a bug in a real codebase.",
+        "motivation": "Reading a new codebase is slow and boring when you only read files. Detective turns it into a case: you get a bug told from the outside and a list of suspect files. A game master that has read the code gives clues but never the answer. You win by naming the file, the line and the chain from trigger to symptom.",
+        "goals": [
+          "Cases built from a real repo",
+          "Buy clues or ask the game master a question",
+          "Name the trigger, the condition and the symptom",
+          "Fewer clues means a bigger reward",
+          "Runs fully on my machine"
+        ],
+        "images": [
+          "Case file with the story, pinned suspects and bought clues",
+          "The desk: ask the game master, and the accusation form"
+        ]
+      },
+      "jarvis": {
+        "goal": "One local page that shows my day: calendar, next steps, meeting notes and what my agents need from me.",
+        "motivation": "My day is spread over a calendar, Notion, several coding agents and two small games. Jarvis pulls them into one page on my Mac, so in the morning I see meetings, next steps and the decisions waiting for me. Every source is optional and it only reads, it never writes anywhere.",
+        "goals": [
+          "Today's and tomorrow's events from Google Calendar",
+          "Next steps and meeting notes from Notion",
+          "Open decisions, blocked work and ready PRs from Guild",
+          "Battles and open cases from Arcade and Detective",
+          "A short notice on the Mac before each meeting"
+        ],
+        "images": [
+          "Day dashboard with alerts, today's timeline, next meeting and next steps (fake data)",
+          "Experimental Quest page with Today, Next and Alerts panels (fake data)"
+        ]
+      },
       "claude-deck": {
         "goal": "One terminal screen to watch every Claude Code session across all your accounts.",
         "motivation": "When several Claude Code sessions run in different terminal tabs and accounts, it is hard to know which one is working, which one is waiting, and what each one costs. claude-deck reads Claude Code's own local files, so it needs no API key and sends nothing over the network.",
@@ -454,18 +500,6 @@
         "images": [
           "Terminal output of a real search over historical documents of the Amazon region"
         ]
-      },
-      "my-neovim": {
-        "goal": "My Neovim setup for web development, built on LazyVim.",
-        "motivation": "I wanted an editor that lives in the terminal and that I can keep in a repo. It started from the LazyVim starter template, then I added the tools for web work and, later, Java debugging and Git conflict handling.",
-        "goals": [
-          "Keep the whole editor setup in one repo",
-          "Set up the tools for web development",
-          "Add Java debugging (DAP)",
-          "Handle Git conflicts inside the editor",
-          "Work fully from the terminal"
-        ],
-        "images": []
       }
     }
   },

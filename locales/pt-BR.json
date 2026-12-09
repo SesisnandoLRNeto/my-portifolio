@@ -410,6 +410,52 @@
         ],
         "note": "O código é público no GitHub, mas ainda não tem licença: é uma ferramenta pessoal, não um produto open source."
       },
+      "arcade-adventure": {
+        "goal": "Um jogo de masmorra em pixel art que transforma cada quest concluída do Guild em perguntas sobre a mudança no código.",
+        "motivation": "Quando agentes escrevem o código, é fácil fazer merge de uma mudança que você nunca entendeu de verdade. O Arcade transforma cada quest concluída em uma masmorra curta: você anda pelas salas, enfrenta inimigos e responde perguntas sobre por que a mudança existe, o que ela cobre, como é testada e o que entrou no merge. Ele só lê os arquivos do Guild e nunca bloqueia um merge.",
+        "goals": [
+          "Cinco salas por quest: motivo, escopo, testes, regras e o merge",
+          "Respostas em cartas animadas com contexto, efeito e pista",
+          "Quatro classes de herói, cada uma com uma pequena habilidade",
+          "Perguntas surpresa na névoa trazem de volta as que você errou",
+          "Progresso salvo com níveis e pontuação"
+        ],
+        "images": [
+          "Mapa da masmorra em pixel art: o herói encontra um goblin na sala do plano (dados fictícios)",
+          "Batalha com o Fog Wraith: três cartas de resposta com contexto, efeito e pista (dados fictícios)",
+          "Escolha seu herói: quatro classes e um pequeno editor de visual"
+        ]
+      },
+      "detective": {
+        "goal": "Um jogo de mistério em que você encontra a causa raiz de um bug em um código real.",
+        "motivation": "Ler um código novo é lento e cansativo quando você só lê arquivos. O Detective transforma isso em um caso: você recebe um bug contado de fora e uma lista de arquivos suspeitos. Um mestre do jogo que leu o código dá pistas, mas nunca a resposta. Você vence ao apontar o arquivo, a linha e a cadeia do gatilho ao sintoma.",
+        "goals": [
+          "Casos criados a partir de um repositório real",
+          "Compre pistas ou faça uma pergunta ao mestre",
+          "Aponte o gatilho, a condição e o sintoma",
+          "Menos pistas, maior recompensa",
+          "Roda todo na minha máquina"
+        ],
+        "images": [
+          "Ficha do caso com a história, suspeitos fixados e pistas compradas",
+          "A mesa: pergunte ao mestre e o formulário de acusação"
+        ]
+      },
+      "jarvis": {
+        "goal": "Uma página local que mostra meu dia: agenda, próximos passos, notas de reunião e o que meus agentes precisam de mim.",
+        "motivation": "Meu dia fica espalhado entre agenda, Notion, vários agentes de código e dois joguinhos. O Jarvis junta tudo em uma página no meu Mac, então de manhã vejo reuniões, próximos passos e as decisões me esperando. Cada fonte é opcional e ele só lê, nunca escreve em lugar nenhum.",
+        "goals": [
+          "Eventos de hoje e amanhã do Google Calendar",
+          "Próximos passos e notas de reunião do Notion",
+          "Decisões abertas, trabalho bloqueado e PRs prontos do Guild",
+          "Batalhas e casos abertos do Arcade e do Detective",
+          "Um aviso curto no Mac antes de cada reunião"
+        ],
+        "images": [
+          "Painel do dia com alertas, agenda de hoje, próxima reunião e próximos passos (dados fictícios)",
+          "Página experimental Quest com os painéis Hoje, Próximo e Alertas (dados fictícios)"
+        ]
+      },
       "claude-deck": {
         "goal": "Uma tela de terminal para acompanhar todas as sessões do Claude Code, de todas as suas contas.",
         "motivation": "Quando várias sessões do Claude Code rodam em abas e contas diferentes, fica difícil saber qual está trabalhando, qual está esperando e quanto cada uma custa. O claude-deck lê os arquivos locais do próprio Claude Code, então não precisa de chave de API e não envia nada pela rede.",
@@ -454,18 +500,6 @@
         "images": [
           "Saída de terminal de uma busca real em documentos históricos da região amazônica"
         ]
-      },
-      "my-neovim": {
-        "goal": "Minha configuração do Neovim para desenvolvimento web, baseada no LazyVim.",
-        "motivation": "Eu queria um editor que vivesse no terminal e que eu pudesse guardar num repositório. Ele começou do template inicial do LazyVim, depois adicionei as ferramentas para trabalho web e, mais tarde, depuração de Java e tratamento de conflitos do Git.",
-        "goals": [
-          "Manter toda a configuração do editor em um repositório",
-          "Configurar as ferramentas para desenvolvimento web",
-          "Adicionar depuração de Java (DAP)",
-          "Resolver conflitos do Git dentro do editor",
-          "Trabalhar totalmente pelo terminal"
-        ],
-        "images": []
       }
     }
   },

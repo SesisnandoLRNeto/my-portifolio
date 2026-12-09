@@ -40,13 +40,15 @@ const Project = ({ id }) => {
         <P>{text.goal}</P>
 
         <Box ml={4} my={4}>
-          <Box>
-            <Meta>GitHub</Meta>
-            <Link href={project.github} isExternal>
-              {project.github.replace("https://", "")}{" "}
-              <ExternalLinkIcon mx="2px" />
-            </Link>
-          </Box>
+          {project.github && (
+            <Box>
+              <Meta>GitHub</Meta>
+              <Link href={project.github} isExternal>
+                {project.github.replace("https://", "")}{" "}
+                <ExternalLinkIcon mx="2px" />
+              </Link>
+            </Box>
+          )}
           {project.article && (
             <Box mt={1}>
               <Meta>{t("projects.labels.article")}</Meta>
