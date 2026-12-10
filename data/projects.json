@@ -51,7 +51,7 @@
     ],
     "images": [
       {
-        "src": "/images/projects/arcade-adventure/map.webp"
+        "src": "/images/projects/arcade-adventure/dungeon.webp"
       },
       {
         "src": "/images/projects/arcade-adventure/battle.webp"
@@ -72,7 +72,7 @@
     ],
     "images": [
       {
-        "src": "/images/projects/detective/case.webp"
+        "src": "/images/projects/detective/suspects.webp"
       },
       {
         "src": "/images/projects/detective/ask.webp"
@@ -86,13 +86,18 @@
     "stack": [
       "Python (standard library)",
       "HTML/CSS/JS",
+      "Web Speech API",
+      "Claude Code CLI",
       "iCal",
       "Notion API",
-      "launchd"
+      "tmux"
     ],
     "images": [
       {
-        "src": "/images/projects/jarvis/today.webp"
+        "src": "/images/projects/jarvis/hud.webp"
+      },
+      {
+        "src": "/images/projects/jarvis/deck.webp"
       },
       {
         "src": "/images/projects/jarvis/quest.webp"

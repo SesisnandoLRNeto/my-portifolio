@@ -396,6 +396,7 @@
           "Un tablero de campaña por ticket y una sala de mapas con cada archivo cambiado",
           "Un tesoro con lo que cada modelo costó de verdad, y una sala de héroes donde cada modelo sube de nivel",
           "Un modelo por defecto y uno de reserva para cada tipo de tarea",
+          "Una página de fin de día con lo que se entregó, las reglas que cambiaron y lo que queda",
           "Todo el estado en archivos simples en tu propia máquina"
         ],
         "images": [
@@ -412,48 +413,52 @@
       },
       "arcade-adventure": {
         "goal": "Un juego de mazmorras en pixel art que convierte cada quest terminada de Guild en preguntas sobre el cambio de código.",
-        "motivation": "Cuando los agentes escriben el código, es fácil hacer merge de un cambio que nunca entendiste de verdad. Arcade convierte cada quest terminada en una mazmorra corta: recorres las salas, enfrentas enemigos y respondes preguntas sobre por qué existe el cambio, qué cubre, cómo se prueba y qué entró en el merge. Solo lee los archivos de Guild y nunca bloquea un merge.",
+        "motivation": "Cuando los agentes escriben el código, es fácil hacer merge de un cambio que nunca entendiste de verdad. Arcade convierte cada quest terminada en una mazmorra corta: luchas contra criaturas en tiempo real, resuelves salas de acertijos y enfrentas en cada sala a un enemigo que pregunta por qué existe el cambio, qué cubre, cómo se prueba y qué entró en el merge. Funciona con Guild, cualquier rama o PR de git y cualquier CLI de IA, y nunca bloquea un merge.",
         "goals": [
-          "Cinco salas por quest: motivo, alcance, pruebas, reglas y el merge",
-          "Respuestas como cartas animadas con contexto, efecto y pista",
-          "Cuatro clases de héroe, cada una con una pequeña habilidad",
-          "Preguntas sorpresa en la niebla traen de vuelta las que fallaste",
-          "Progreso guardado con niveles y puntuación"
+          "Cinco salas por quest: por qué, alcance, pruebas, reglas y el merge",
+          "Combate en tiempo real con armas de cada clase que suben de nivel en el yunque",
+          "Salas de acertijos: fosos, rocas, hielo, placas de presión, cristales, bombas y antorchas",
+          "Una mazmorra aleatoria nueva en cada partida, con objetos de distintas rarezas",
+          "Respuestas en cartas coleccionables con contexto, efecto y pista",
+          "Funciona con quests de Guild, cualquier rama o PR de git y cualquier CLI de IA"
         ],
         "images": [
-          "Mapa de la mazmorra en pixel art: el héroe encuentra un goblin en la sala del plan (datos ficticios)",
+          "Una mazmorra aleatoria: arañas, un Fog Wraith dormido, un barril para lanzar y un cartel de ayuda (quest demo)",
           "Batalla con el Fog Wraith: tres cartas de respuesta con contexto, efecto y pista (datos ficticios)",
-          "Elige tu héroe: cuatro clases y un pequeño editor de apariencia"
+          "Elige tu héroe: cuatro clases y un pequeño editor de aspecto"
         ]
       },
       "detective": {
         "goal": "Un juego de misterio donde encuentras la causa raíz de un bug en un código real.",
         "motivation": "Leer un código nuevo es lento y aburrido cuando solo lees archivos. Detective lo convierte en un caso: recibes un bug contado desde fuera y una lista de archivos sospechosos. Un director de juego que leyó el código da pistas, pero nunca la respuesta. Ganas al señalar el archivo, la línea y la cadena del disparador al síntoma.",
         "goals": [
-          "Casos creados a partir de un repositorio real",
-          "Compra pistas o hazle una pregunta al director",
+          "Casos creados a partir de un repositorio real, en el commit anterior a la corrección",
+          "Compra pistas o hazle una pregunta al director de juego",
+          "Marca cuánto sospechas de cada archivo mientras piensas",
           "Señala el disparador, la condición y el síntoma",
           "Menos pistas, mayor recompensa",
-          "Funciona todo en mi máquina"
+          "Funciona por completo en mi máquina"
         ],
         "images": [
-          "Expediente del caso con la historia, sospechosos fijados y pistas compradas",
-          "El escritorio: pregunta al director y el formulario de acusación"
+          "Expediente del caso con la historia y los sospechosos en el tablero, marcados de improbable a sospechoso principal",
+          "El escritorio: pregunta al director de juego, y el formulario de acusación"
         ]
       },
       "jarvis": {
-        "goal": "Una página local que muestra mi día: agenda, próximos pasos, notas de reuniones y lo que mis agentes necesitan de mí.",
-        "motivation": "Mi día está repartido entre la agenda, Notion, varios agentes de código y dos pequeños juegos. Jarvis los reúne en una página en mi Mac, así por la mañana veo reuniones, próximos pasos y las decisiones que me esperan. Cada fuente es opcional y solo lee, nunca escribe en ningún lado.",
+        "goal": "Un asistente de voz en mi Mac que muestra mi día y abre y coordina mis apps: Guild, Notion, la agenda y mis dos juegos.",
+        "motivation": "Mi día está repartido entre la agenda, Notion, varios agentes de código y dos pequeños juegos. Jarvis los reúne en un HUD en mi Mac. Le hablo en inglés o portugués: lee en voz alta lo que necesita de mí, abre apps, muestra apps locales lado a lado y pasa mensajes a mis agentes en inglés. Solo ejecuta acciones de una lista fija, y todo lo que va a un agente espera mi sí.",
         "goals": [
-          "Eventos de hoy y mañana de Google Calendar",
-          "Próximos pasos y notas de reuniones de Notion",
-          "Decisiones abiertas, trabajo bloqueado y PRs listos de Guild",
-          "Batallas y casos abiertos de Arcade y Detective",
-          "Un aviso corto en el Mac antes de cada reunión"
+          "Comandos de voz con palabra de activación (Jarvis o Friday), pulsar para hablar o escribir",
+          "Entrada en inglés o portugués, salida en inglés claro para los agentes",
+          "Abre Guild, Notion, la agenda, Arcade, Detective o cualquier app del Mac, y arranca los servidores locales cuando están parados",
+          "Un deck que muestra apps locales lado a lado, y rutinas como \"start my day\" y \"game time\"",
+          "Los eventos del día, los próximos pasos de Notion y lo que Guild, Arcade y Detective necesitan de mí",
+          "Una lista fija de acciones, y confirmación antes de cualquier mensaje a un agente"
         ],
         "images": [
-          "Panel del día con alertas, agenda de hoy, próxima reunión y próximos pasos (datos ficticios)",
-          "Página experimental Quest con los paneles Hoy, Siguiente y Alertas (datos ficticios)"
+          "HUD de Jarvis: un resumen hablado y un pedido en portugués enviado al agente en inglés (datos ficticios)",
+          "Persona Friday: Arcade y Detective lado a lado en el deck después de \"game time\" (datos ficticios)",
+          "Página Quest experimental con los paneles Today, Next y Alerts (datos ficticios)"
         ]
       },
       "claude-deck": {

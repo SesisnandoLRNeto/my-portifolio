@@ -396,6 +396,7 @@
           "A campaign board per ticket and a map room with every changed file",
           "A treasury with what each model really cost, and a hall of heroes where each model levels up",
           "A default and a fallback model for each kind of task",
+          "An end-of-day page with what shipped, the rules that changed and what is left",
           "All state in plain files on your own machine"
         ],
         "images": [
@@ -412,16 +413,17 @@
       },
       "arcade-adventure": {
         "goal": "A pixel dungeon game that turns each finished Guild quest into questions about the code change.",
-        "motivation": "When agents write the code, it is easy to merge a change you never really understood. Arcade turns each finished quest into a short dungeon: you walk the rooms, meet foes and answer questions about why the change exists, what it covers, how it is tested and what it merged. It only reads Guild's files and never blocks a merge.",
+        "motivation": "When agents write the code, it is easy to merge a change you never really understood. Arcade turns each finished quest into a short dungeon: you fight creeps in real time, solve puzzle rooms and face a foe in each room who asks why the change exists, what it covers, how it is tested and what it merged. It works with Guild, any git branch or PR, and any AI CLI, and it never blocks a merge.",
         "goals": [
           "Five rooms per quest: why, scope, tests, rules and the merge",
-          "Answers shown as animated trading cards with context, effect and clue",
-          "Four hero classes, each with a small skill",
-          "Wild questions in the fog bring back the ones you missed",
-          "Saved progress with levels and score"
+          "Real-time combat with class weapons that level up at the anvil",
+          "Puzzle rooms: pitfalls, boulders, ice, pressure plates, crystals, bombs and torches",
+          "A new random dungeon on every run, with loot of different rarities",
+          "Answers shown as trading cards with context, effect and clue",
+          "Works with Guild quests, any git branch or PR, and any AI CLI"
         ],
         "images": [
-          "Pixel dungeon map: the hero meets a goblin in the plan hall (fake data)",
+          "A random dungeon: spiders, a sleeping Fog Wraith, a barrel to throw and a hint sign (demo quest)",
           "Battle with the Fog Wraith: three answer cards with context, effect and clue (fake data)",
           "Pick your hero: four classes and a small look editor"
         ]
@@ -430,29 +432,32 @@
         "goal": "A mystery game where you find the root cause of a bug in a real codebase.",
         "motivation": "Reading a new codebase is slow and boring when you only read files. Detective turns it into a case: you get a bug told from the outside and a list of suspect files. A game master that has read the code gives clues but never the answer. You win by naming the file, the line and the chain from trigger to symptom.",
         "goals": [
-          "Cases built from a real repo",
+          "Cases built from a real repo, at the commit before the fix",
           "Buy clues or ask the game master a question",
+          "Mark how much you suspect each file while you think",
           "Name the trigger, the condition and the symptom",
           "Fewer clues means a bigger reward",
           "Runs fully on my machine"
         ],
         "images": [
-          "Case file with the story, pinned suspects and bought clues",
+          "Case file with the story and the pinned suspects, marked from unlikely to prime suspect",
           "The desk: ask the game master, and the accusation form"
         ]
       },
       "jarvis": {
-        "goal": "One local page that shows my day: calendar, next steps, meeting notes and what my agents need from me.",
-        "motivation": "My day is spread over a calendar, Notion, several coding agents and two small games. Jarvis pulls them into one page on my Mac, so in the morning I see meetings, next steps and the decisions waiting for me. Every source is optional and it only reads, it never writes anywhere.",
+        "goal": "A voice assistant on my Mac that shows my day and opens and coordinates my apps: Guild, Notion, the calendar and my two games.",
+        "motivation": "My day is spread over a calendar, Notion, several coding agents and two small games. Jarvis pulls them into one HUD on my Mac. I talk to it in English or Portuguese: it reads out what needs me, opens apps, shows local apps side by side and passes messages to my agents in English. It only runs actions from a fixed list, and anything sent to an agent waits for my yes.",
         "goals": [
-          "Today's and tomorrow's events from Google Calendar",
-          "Next steps and meeting notes from Notion",
-          "Open decisions, blocked work and ready PRs from Guild",
-          "Battles and open cases from Arcade and Detective",
-          "A short notice on the Mac before each meeting"
+          "Voice commands with a wake word (Jarvis or Friday), push to talk or typing",
+          "English or Portuguese in, clear English out to the agents",
+          "Opens Guild, Notion, the calendar, Arcade, Detective or any Mac app, and starts local servers when they are down",
+          "A deck that shows local apps side by side, plus routines like \"start my day\" and \"game time\"",
+          "Today's events, Notion next steps and what Guild, Arcade and Detective need from me",
+          "A fixed list of actions, and a confirmation before any message to an agent"
         ],
         "images": [
-          "Day dashboard with alerts, today's timeline, next meeting and next steps (fake data)",
+          "Jarvis HUD: a spoken brief and a Portuguese request sent to the agent in English (fake data)",
+          "Friday persona: Arcade and Detective side by side in the deck after \"game time\" (fake data)",
           "Experimental Quest page with Today, Next and Alerts panels (fake data)"
         ]
       },
