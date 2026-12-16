@@ -175,8 +175,9 @@ function buildScene(root) {
 
   // mug with steam
   const mug = group(g)
-  box(mug, 0.11, 0.13, 0.11, 0.52, 0.88, 0.05, 0xd9704a)
-  box(mug, 0.03, 0.07, 0.05, 0.6, 0.89, 0.05, 0xd9704a)
+  box(mug, 0.17, 0.2, 0.17, 0.52, 0.915, 0.05, 0xd9704a)
+  box(mug, 0.13, 0.01, 0.13, 0.52, 1.016, 0.05, 0x3b2418) // coffee
+  box(mug, 0.045, 0.11, 0.07, 0.625, 0.92, 0.05, 0xd9704a)
   parts.steam = [0, 1, 2, 3].map(() =>
     box(
       g,
@@ -423,6 +424,7 @@ const NightCoder = () => {
         name && live.current.actions[name].run ? "pointer" : "default"
     }
     const onMove = e => {
+      if (dragging && dragged > 5) return
       const [x, y, px, py] = local(e)
       pointer.set(x, y)
       const name = pick(x, y)
@@ -433,7 +435,38 @@ const NightCoder = () => {
       hover(null)
       setTip(null)
     }
+    // drag to turn the whole desk around; a drag is not a click
+    let dragging = false
+    let dragged = 0
+    let lastX = 0
+    let spin = 0
+    let spinSpeed = 0
+    let idle = 99
+    const onDown = e => {
+      dragging = true
+      dragged = 0
+      lastX = e.clientX
+      renderer.domElement.setPointerCapture(e.pointerId)
+    }
+    const onDrag = e => {
+      if (!dragging) return
+      const dx = e.clientX - lastX
+      lastX = e.clientX
+      dragged += Math.abs(dx)
+      spinSpeed = dx * 0.012
+      spin += spinSpeed
+      idle = 0
+      if (dragged > 5) {
+        renderer.domElement.style.cursor = "grabbing"
+        setTip(null)
+      }
+    }
+    const onUp = () => {
+      dragging = false
+      renderer.domElement.style.cursor = "default"
+    }
     const onClick = e => {
+      if (dragged > 5) return
       const [x, y] = local(e)
       const name = pick(x, y)
       const act = name && live.current.actions[name]
@@ -449,6 +482,11 @@ const NightCoder = () => {
     renderer.domElement.addEventListener("pointermove", onMove)
     renderer.domElement.addEventListener("pointerleave", onLeave)
     renderer.domElement.addEventListener("click", onClick)
+    renderer.domElement.addEventListener("pointerdown", onDown)
+    renderer.domElement.addEventListener("pointermove", onDrag)
+    renderer.domElement.addEventListener("pointerup", onUp)
+    renderer.domElement.addEventListener("pointercancel", onUp)
+    renderer.domElement.style.touchAction = "pan-y"
     window.addEventListener("pointermove", onWindowMove)
 
     const onResize = () => {
@@ -467,7 +505,17 @@ const NightCoder = () => {
     const loop = () => {
       req = requestAnimationFrame(loop)
       const time = clock.getElapsedTime()
-      root.rotation.y = Math.sin(time * 0.25) * 0.4
+      // after a drag the desk keeps turning a little, then eases back to the front
+      if (!dragging) {
+        spin += spinSpeed
+        spinSpeed *= 0.94
+        idle += 1 / 60
+        if (idle > 3) {
+          spin = Math.atan2(Math.sin(spin), Math.cos(spin))
+          spin = lerp(spin, 0, 0.03)
+        }
+      }
+      root.rotation.y = spin + Math.sin(time * 0.25) * 0.4
       parts.code.update(time)
       parts.game.update(time)
       parts.arms.forEach((el2, i) => {
@@ -504,7 +552,7 @@ const NightCoder = () => {
       if (hovered !== "lamp") parts.bulb.material.emissiveIntensity = 1.5 * lampLevel
       parts.steam.forEach((p, i) => {
         const k = (time * 0.45 + i / 4) % 1
-        p.position.set(0.52 + Math.sin(k * 6 + i) * 0.04, 0.95 + k * 0.4, 0.05)
+        p.position.set(0.52 + Math.sin(k * 6 + i) * 0.05, 1.04 + k * 0.45, 0.05)
         p.material.opacity = 0.6 * (1 - k)
         p.scale.setScalar(1 + k * 1.2)
       })
@@ -518,6 +566,10 @@ const NightCoder = () => {
       renderer.domElement.removeEventListener("pointermove", onMove)
       renderer.domElement.removeEventListener("pointerleave", onLeave)
       renderer.domElement.removeEventListener("click", onClick)
+      renderer.domElement.removeEventListener("pointerdown", onDown)
+      renderer.domElement.removeEventListener("pointermove", onDrag)
+      renderer.domElement.removeEventListener("pointerup", onUp)
+      renderer.domElement.removeEventListener("pointercancel", onUp)
       window.removeEventListener("pointermove", onWindowMove)
       window.removeEventListener("resize", onResize)
       scene.traverse(o => {
