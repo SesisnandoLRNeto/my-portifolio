@@ -626,5 +626,9 @@
       "period": "Feb 2017 - Jun 2017",
       "text": "Developed an intranet system using Drupal for educational purposes, used by students within a lab environment."
     }
+  },
+  "desk": {
+    "gameSoon": "Game: coming soon",
+    "alt": "A developer typing at a desk at night. Point at the laptop, mug, books, papers, lamp or game console to open works, projects, posts, the CV, switch the theme, or play."
   }
 }

@@ -1,7 +1,7 @@
 import { Box, Container } from "@chakra-ui/react"
 import Navbar from "../navbar"
 import Head from "next/head"
-import VoxelDesktop from "../voxel-desktop"
+import NightCoder from "../night-coder"
 import NoSsr from "../no-ssr"
 import { useT } from "../../libs/i18n"
 
@@ -18,7 +18,7 @@ const Main = ({ children, router }) => {
 
       <Container maxW="container.md" pt={14}>
         <NoSsr>
-          <VoxelDesktop />
+          <NightCoder />
         </NoSsr>
         {children}
       </Container>

@@ -626,5 +626,9 @@
       "period": "feb 2017 - jun 2017",
       "text": "Desarrollé una intranet con Drupal con fines educativos, usada por los alumnos en el laboratorio de la escuela."
     }
+  },
+  "desk": {
+    "gameSoon": "Juego: muy pronto",
+    "alt": "Un desarrollador escribiendo en un escritorio de noche. Apunta al portátil, la taza, los libros, los papeles, la lámpara o la consola para abrir experiencia, proyectos, artículos, el CV, cambiar el tema o jugar."
   }
 }
