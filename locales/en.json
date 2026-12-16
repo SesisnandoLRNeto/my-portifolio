@@ -629,6 +629,23 @@
   },
   "desk": {
     "gameSoon": "Game: coming soon",
+    "play": "Play",
     "alt": "A developer typing at a desk at night. Point at the laptop, mug, books, papers, lamp or game console to open works, projects, posts, the CV, switch the theme, or play."
+  },
+  "play": {
+    "title": "Desk dungeon",
+    "subtitle": "One room, 90 seconds. Swing at the slimes and keep your hearts.",
+    "intro": "Type your name to enter the dungeon.",
+    "name": "Your name",
+    "start": "Enter",
+    "again": "Play again",
+    "over": "Time's up! Score:",
+    "score": "SCORE",
+    "time": "TIME",
+    "attack": "Hit",
+    "best": "Best scores",
+    "empty": "No scores yet. Be the first.",
+    "local": "Scores are saved only in this browser.",
+    "controls": "Move: arrows or WASD. Attack: Space or J."
   }
 }

@@ -629,6 +629,23 @@
   },
   "desk": {
     "gameSoon": "Juego: muy pronto",
+    "play": "Jugar",
     "alt": "Un desarrollador escribiendo en un escritorio de noche. Apunta al portátil, la taza, los libros, los papeles, la lámpara o la consola para abrir experiencia, proyectos, artículos, el CV, cambiar el tema o jugar."
+  },
+  "play": {
+    "title": "Mazmorra del escritorio",
+    "subtitle": "Una sala, 90 segundos. Golpea a los slimes y cuida tus corazones.",
+    "intro": "Escribe tu nombre para entrar en la mazmorra.",
+    "name": "Tu nombre",
+    "start": "Entrar",
+    "again": "Jugar otra vez",
+    "over": "¡Se acabó! Puntos:",
+    "score": "PUNTOS",
+    "time": "TIEMPO",
+    "attack": "Golpe",
+    "best": "Mejores puntuaciones",
+    "empty": "Aún no hay puntuaciones. Sé el primero.",
+    "local": "Las puntuaciones se guardan solo en este navegador.",
+    "controls": "Mover: flechas o WASD. Atacar: Espacio o J."
   }
 }

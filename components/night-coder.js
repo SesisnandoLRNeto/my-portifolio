@@ -238,28 +238,46 @@ function buildScene(root) {
   sheetTop.position.set(0.015, 0.019, -0.01)
   cv.add(sheetTop)
 
-  // handheld game console: the game (soon)
-  const consoleG = group(g, 0.34, 0.828, 0.5)
-  consoleG.rotation.y = -0.35
-  box(consoleG, 0.2, 0.025, 0.1, 0, 0, 0, 0x2a2d33)
-  box(consoleG, 0.05, 0.03, 0.1, -0.125, 0, 0, 0x00b8f0)
-  box(consoleG, 0.05, 0.03, 0.1, 0.125, 0, 0, 0xff4554)
-  const game = canvasTexture(48, 26, (c, t, w, h) => {
+  // handheld game console, bigger than life: opens the game
+  const consoleG = group(g, 0.28, 0.832, 0.47)
+  consoleG.rotation.y = -0.3
+  box(consoleG, 0.32, 0.035, 0.17, 0, 0, 0, 0x1f2126)
+  for (const [x, accent] of [
+    [-0.2, 0x00b8f0],
+    [0.2, 0xff4554]
+  ]) {
+    box(consoleG, 0.08, 0.04, 0.17, x, 0, 0, 0x2a2d33)
+    box(consoleG, 0.012, 0.042, 0.15, x - Math.sign(x) * 0.04, 0, 0, accent, {
+      emissive: accent,
+      emissiveIntensity: 0.6
+    })
+    box(consoleG, 0.035, 0.03, 0.035, x, 0.03, -0.035, 0x111216)
+    for (const [bx, bz] of [
+      [0, 0.03],
+      [0.018, 0.05],
+      [-0.018, 0.05]
+    ])
+      box(consoleG, 0.014, 0.012, 0.014, x + bx, 0.022, bz, 0x9aa1ad)
+  }
+  const game = canvasTexture(64, 34, (c, t, w, h) => {
     c.fillStyle = "#14121c"
     c.fillRect(0, 0, w, h)
     c.fillStyle = "#3b3550"
-    for (let x = 0; x < w; x += 6) c.fillRect(x, 20, 5, 6)
+    for (let x = 0; x < w; x += 8) c.fillRect(x, 26, 7, 8)
     c.fillStyle = "#ffd166"
-    c.fillRect(6 + ((t * 10) % 34), 12, 5, 7)
+    const hx = 6 + ((t * 12) % 44)
+    c.fillRect(hx, 16, 6, 9)
     c.fillStyle = "#ff5a7a"
-    c.fillRect(38, 13, 5, 6)
+    c.fillRect(52, 18, 6, 7)
+    c.fillStyle = "#5ee7ff"
+    if (Math.floor(t * 3) % 2) c.fillRect(hx + 7, 19, 4, 2)
   })
   const gameScreen = new THREE.Mesh(
-    new THREE.PlaneGeometry(0.17, 0.085),
+    new THREE.PlaneGeometry(0.29, 0.15),
     new THREE.MeshBasicMaterial({ map: game.tex })
   )
   gameScreen.rotation.x = -Math.PI / 2
-  gameScreen.position.y = 0.014
+  gameScreen.position.y = 0.019
   consoleG.add(gameScreen)
   parts.game = game
 
@@ -318,7 +336,7 @@ const NightCoder = () => {
       run: () => window.open(cvHref(locale), "_blank", "noopener")
     },
     lamp: { label: t("nav.toggleTheme"), run: toggleColorMode },
-    console: { label: t("desk.gameSoon"), run: null }
+    console: { label: t("desk.play"), run: () => router.push("/play") }
   }
   live.current.dark = colorMode === "dark"
 
@@ -445,6 +463,7 @@ const NightCoder = () => {
     let lookX = 0
     let lookY = 0
     let lampLevel = live.current.dark ? 1 : 0
+    const seen = new THREE.Vector3()
     const loop = () => {
       req = requestAnimationFrame(loop)
       const time = clock.getElapsedTime()
@@ -457,8 +476,22 @@ const NightCoder = () => {
           Math.sin(time * 15 + i * 2.1) * Math.max(0, Math.sin(time * 0.9 + i)) * 0.09
       })
       parts.torso.scale.y = 1 + Math.sin(time * 2) * 0.012
-      lookX = lerp(lookX, pointer.x * 0.55, 0.06)
-      lookY = lerp(lookY, -pointer.y * 0.25 + 0.02, 0.06)
+      let wantX = pointer.x * 0.55
+      let wantY = -pointer.y * 0.25 + 0.02
+      if (hovered) {
+        // look at the object under the cursor
+        parts.clickable[hovered].getWorldPosition(seen)
+        parts.torso.worldToLocal(seen).sub(parts.head.position)
+        if (hovered === "laptop") seen.set(0, 0.1, 0.45)
+        wantX = THREE.MathUtils.clamp(Math.atan2(seen.x, seen.z), -1.1, 1.1)
+        wantY = THREE.MathUtils.clamp(
+          Math.atan2(-seen.y, Math.hypot(seen.x, seen.z)),
+          -0.3,
+          0.7
+        )
+      }
+      lookX = lerp(lookX, wantX, 0.08)
+      lookY = lerp(lookY, wantY, 0.08)
       parts.head.rotation.set(lookY, lookX, 0)
       const blink = time % 3.7 < 0.13
       parts.eyes.forEach(e => (e.scale.y = blink ? 0.15 : 1))

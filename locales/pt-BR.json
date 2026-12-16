@@ -629,6 +629,23 @@
   },
   "desk": {
     "gameSoon": "Jogo: em breve",
+    "play": "Jogar",
     "alt": "Um desenvolvedor digitando em uma mesa à noite. Aponte para o notebook, a caneca, os livros, os papéis, a luminária ou o videogame para abrir experiência, projetos, artigos, o currículo, trocar o tema ou jogar."
+  },
+  "play": {
+    "title": "Masmorra da mesa",
+    "subtitle": "Uma sala, 90 segundos. Ataque as gosmas e guarde seus corações.",
+    "intro": "Digite seu nome para entrar na masmorra.",
+    "name": "Seu nome",
+    "start": "Entrar",
+    "again": "Jogar de novo",
+    "over": "Fim de jogo! Pontos:",
+    "score": "PONTOS",
+    "time": "TEMPO",
+    "attack": "Atacar",
+    "best": "Melhores pontuações",
+    "empty": "Nenhuma pontuação ainda. Seja o primeiro.",
+    "local": "As pontuações ficam salvas só neste navegador.",
+    "controls": "Mover: setas ou WASD. Atacar: Espaço ou J."
   }
 }
