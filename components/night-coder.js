@@ -101,12 +101,19 @@ function buildScene(root) {
   // head
   const head = group(torso, 0, 0.62, 0.02)
   box(head, 0.56, 0.52, 0.52, 0, 0.28, 0, skin)
-  box(head, 0.62, 0.2, 0.6, 0, 0.6, -0.02, hair)
-  box(head, 0.62, 0.46, 0.14, 0, 0.36, -0.25, hair)
-  box(head, 0.12, 0.34, 0.5, -0.3, 0.4, -0.02, hair)
-  box(head, 0.12, 0.34, 0.5, 0.3, 0.4, -0.02, hair)
-  box(head, 0.5, 0.1, 0.1, -0.04, 0.48, 0.26, hair)
-  box(head, 0.16, 0.16, 0.1, 0.2, 0.42, 0.26, hair)
+  // hair: a full, messy top that pushes up around the headphone band
+  box(head, 0.64, 0.22, 0.62, 0, 0.6, -0.02, hair)
+  box(head, 0.66, 0.2, 0.6, 0, 0.8, -0.03, hair)
+  box(head, 0.2, 0.14, 0.22, -0.2, 0.94, 0.06, hair)
+  box(head, 0.22, 0.17, 0.24, 0.04, 0.95, -0.06, hair)
+  box(head, 0.18, 0.12, 0.2, 0.22, 0.92, 0.1, hair)
+  box(head, 0.16, 0.1, 0.18, -0.06, 0.92, -0.24, hair)
+  box(head, 0.64, 0.56, 0.16, 0, 0.32, -0.25, hair)
+  box(head, 0.12, 0.44, 0.52, -0.31, 0.36, -0.02, hair)
+  box(head, 0.12, 0.44, 0.52, 0.31, 0.36, -0.02, hair)
+  box(head, 0.2, 0.2, 0.1, -0.18, 0.44, 0.27, hair)
+  box(head, 0.18, 0.15, 0.1, 0.01, 0.47, 0.27, hair)
+  box(head, 0.18, 0.19, 0.1, 0.19, 0.45, 0.27, hair)
   parts.eyes = [-0.12, 0.12].map(x =>
     box(head, 0.08, 0.11, 0.02, x, 0.27, 0.265, 0x1b1b24)
   )
@@ -362,9 +369,9 @@ const NightCoder = () => {
     const cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.1, 100)
     const a = 0.2 * Math.PI
     cam.position.set(20 * Math.sin(a), 10.08, 20 * Math.cos(a))
-    cam.lookAt(0, 0.08, 0)
+    cam.lookAt(0, 0.14, 0)
     const frame = () => {
-      const half = 1.45
+      const half = 1.52
       const r = w / h
       cam.left = -half * r
       cam.right = half * r
