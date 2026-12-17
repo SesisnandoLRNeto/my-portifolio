@@ -660,24 +660,47 @@
   },
   "travels": {
     "title": "Places I've been",
-    "intro": "This page is a bit more personal. My work in software gave me something I don't take for granted: the chance to save up and see places I used to know only from pictures. In 2023 I spent three weeks in Europe with two friends, walking through cities full of history. Here are a few photos from that trip.",
+    "intro": "This page is a bit more personal. My work in software gave me something I don't take for granted: the chance to save up and see places I used to know only from pictures. These are some of the places I've walked through, many of them full of history.",
     "heroAlt": "Me at a viewpoint over Lisbon",
-    "heroCaption": "Lisbon, May 2023",
+    "heroCaption": "Lisbon",
     "lisboa": {
       "city": "Lisbon",
-      "text": "Where the trip started and ended. The 25 de Abril bridge, seen from Cristo Rei."
+      "text": "The 25 de Abril bridge, seen from Cristo Rei."
     },
-    "londres": {
-      "city": "London",
-      "text": "Tower Bridge on a calm evening by the Thames."
+    "barcelona": {
+      "city": "Barcelona",
+      "text": "The Sagrada Família, still being built more than 140 years after it started."
+    },
+    "paris": {
+      "city": "Paris",
+      "text": "The Arc de Triomphe, early in the morning."
     },
     "roma": {
       "city": "Rome",
       "text": "The Colosseum, almost 2,000 years old and still standing."
     },
+    "vaticano": {
+      "city": "Vatican",
+      "text": "Light coming through the windows of St. Peter's Basilica."
+    },
+    "londres": {
+      "city": "London",
+      "text": "Tower Bridge on a calm evening by the Thames."
+    },
     "porto": {
       "city": "Porto",
       "text": "The Douro river in the evening light."
-    }
+    },
+    "edimburgo": {
+      "city": "Edinburgh",
+      "text": "The Scott Monument, a Gothic tower in the middle of the city."
+    },
+    "madrid": {
+      "city": "Madrid",
+      "text": "A day at Parque Warner, just outside the city."
+    },
+    "nowTitle": "Now",
+    "nowAlt": "Me with my family on a cliff by the sea in Spain",
+    "now": "Today I live in Spain with my family. The trips are slower now and closer to home, and they are my favorite ones."
   }
 }

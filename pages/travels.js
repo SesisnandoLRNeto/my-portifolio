@@ -8,12 +8,23 @@ import lisboa from "../public/images/travels/lisboa.jpg"
 import londres from "../public/images/travels/londres.jpg"
 import roma from "../public/images/travels/roma.jpg"
 import porto from "../public/images/travels/porto.jpg"
+import barcelona from "../public/images/travels/barcelona.jpg"
+import paris from "../public/images/travels/paris.jpg"
+import vaticano from "../public/images/travels/vaticano.jpg"
+import edimburgo from "../public/images/travels/edimburgo.jpg"
+import madrid from "../public/images/travels/madrid.jpg"
+import family from "../public/images/travels/family.jpg"
 
 const places = [
   { id: "lisboa", img: lisboa, pos: "center 60%" },
-  { id: "londres", img: londres, pos: "center 40%" },
+  { id: "barcelona", img: barcelona, pos: "center" },
+  { id: "paris", img: paris, pos: "center" },
   { id: "roma", img: roma, pos: "center" },
-  { id: "porto", img: porto, pos: "center" }
+  { id: "vaticano", img: vaticano, pos: "center" },
+  { id: "londres", img: londres, pos: "center 40%" },
+  { id: "porto", img: porto, pos: "center" },
+  { id: "edimburgo", img: edimburgo, pos: "center 30%" },
+  { id: "madrid", img: madrid, pos: "center 40%" }
 ]
 
 const Travels = () => {
@@ -68,6 +79,19 @@ const Travels = () => {
             </Section>
           ))}
         </SimpleGrid>
+
+        <Section delay={0.3}>
+          <Heading as="h3" fontSize={20} mt={10} mb={4}>
+            {t("travels.nowTitle")}
+          </Heading>
+          <Image
+            src={family}
+            alt={t("travels.nowAlt")}
+            placeholder="blur"
+            style={{ width: "100%", height: "auto", borderRadius: 12 }}
+          />
+          <Text mt={3}>{t("travels.now")}</Text>
+        </Section>
       </Container>
     </Layout>
   )

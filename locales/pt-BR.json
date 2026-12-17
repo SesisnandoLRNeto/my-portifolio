@@ -660,24 +660,47 @@
   },
   "travels": {
     "title": "Lugares por onde passei",
-    "intro": "Esta página é um pouco mais pessoal. Meu trabalho com software me deu algo que eu não considero pouco: a chance de juntar dinheiro e conhecer lugares que eu só conhecia por fotos. Em 2023 passei três semanas na Europa com dois amigos, andando por cidades cheias de história. Aqui estão algumas fotos dessa viagem.",
+    "intro": "Esta página é um pouco mais pessoal. Meu trabalho com software me deu algo que eu não considero pouco: a chance de juntar dinheiro e conhecer lugares que eu só conhecia por fotos. Estes são alguns dos lugares por onde passei, muitos deles cheios de história.",
     "heroAlt": "Eu em um mirante sobre Lisboa",
-    "heroCaption": "Lisboa, maio de 2023",
+    "heroCaption": "Lisboa",
     "lisboa": {
       "city": "Lisboa",
-      "text": "Onde a viagem começou e terminou. A ponte 25 de Abril, vista do Cristo Rei."
+      "text": "A ponte 25 de Abril, vista do Cristo Rei."
     },
-    "londres": {
-      "city": "Londres",
-      "text": "A Tower Bridge numa tarde calma à beira do Tâmisa."
+    "barcelona": {
+      "city": "Barcelona",
+      "text": "A Sagrada Família, ainda em construção mais de 140 anos depois do início."
+    },
+    "paris": {
+      "city": "Paris",
+      "text": "O Arco do Triunfo, bem cedo pela manhã."
     },
     "roma": {
       "city": "Roma",
       "text": "O Coliseu, com quase 2.000 anos e ainda de pé."
     },
+    "vaticano": {
+      "city": "Vaticano",
+      "text": "A luz entrando pelas janelas da Basílica de São Pedro."
+    },
+    "londres": {
+      "city": "Londres",
+      "text": "A Tower Bridge numa tarde calma à beira do Tâmisa."
+    },
     "porto": {
       "city": "Porto",
       "text": "O rio Douro com a luz do fim da tarde."
-    }
+    },
+    "edimburgo": {
+      "city": "Edimburgo",
+      "text": "O Monumento a Scott, uma torre gótica no meio da cidade."
+    },
+    "madrid": {
+      "city": "Madri",
+      "text": "Um dia no Parque Warner, perto da cidade."
+    },
+    "nowTitle": "Agora",
+    "nowAlt": "Eu com minha família num penhasco à beira-mar na Espanha",
+    "now": "Hoje moro na Espanha com a minha família. As viagens agora são mais calmas e mais perto de casa, e são as minhas favoritas."
   }
 }

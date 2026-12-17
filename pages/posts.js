@@ -7,6 +7,7 @@ import Section from "../components/section"
 import thumbnailBloomTaxonomy from "../public/images/deepen-learning.png"
 import thumbnailAiWritting from "../public/images/AI.jpeg"
 import thumbnailGuild from "../public/images/projects/guild/heroes.webp"
+import thumbnailArcade from "../public/images/projects/arcade-adventure/article-cover.jpg"
 import { useT } from "../libs/i18n"
 
 const Posts = () => {
@@ -26,6 +27,15 @@ const Posts = () => {
 
         <Section delay={0.1}>
           <SimpleGrid columns={[1, 2, 2]} gap={6}>
+            <Section delay={0.3}>
+              <GridItem
+                title="I Merged AI Code I Could Not Explain, So I Built a Game That Tests Me"
+                thumbnail={thumbnailArcade}
+                href="https://medium.com/@nandolrneto/i-merged-ai-code-i-could-not-explain-so-i-built-a-game-that-tests-me-bcbad0a8cb57"
+              >
+                {tag}
+              </GridItem>
+            </Section>
             <Section delay={0.3}>
               <GridItem
                 title="I Turned My AI Coding Agents Into an RPG Guild"

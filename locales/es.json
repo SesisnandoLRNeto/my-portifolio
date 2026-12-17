@@ -660,24 +660,47 @@
   },
   "travels": {
     "title": "Lugares donde he estado",
-    "intro": "Esta página es un poco más personal. Mi trabajo en software me dio algo que no doy por sentado: la oportunidad de ahorrar y conocer lugares que antes solo conocía por fotos. En 2023 pasé tres semanas en Europa con dos amigos, recorriendo ciudades llenas de historia. Aquí hay algunas fotos de ese viaje.",
+    "intro": "Esta página es un poco más personal. Mi trabajo en software me dio algo que no doy por sentado: la oportunidad de ahorrar y conocer lugares que antes solo conocía por fotos. Estos son algunos de los lugares por donde he pasado, muchos de ellos llenos de historia.",
     "heroAlt": "Yo en un mirador sobre Lisboa",
-    "heroCaption": "Lisboa, mayo de 2023",
+    "heroCaption": "Lisboa",
     "lisboa": {
       "city": "Lisboa",
-      "text": "Donde empezó y terminó el viaje. El puente 25 de Abril, visto desde el Cristo Rei."
+      "text": "El puente 25 de Abril, visto desde el Cristo Rei."
     },
-    "londres": {
-      "city": "Londres",
-      "text": "El Tower Bridge en una tarde tranquila junto al Támesis."
+    "barcelona": {
+      "city": "Barcelona",
+      "text": "La Sagrada Família, todavía en obras más de 140 años después de empezar."
+    },
+    "paris": {
+      "city": "París",
+      "text": "El Arco del Triunfo, temprano por la mañana."
     },
     "roma": {
       "city": "Roma",
       "text": "El Coliseo, con casi 2.000 años y todavía en pie."
     },
+    "vaticano": {
+      "city": "Vaticano",
+      "text": "La luz entrando por las ventanas de la Basílica de San Pedro."
+    },
+    "londres": {
+      "city": "Londres",
+      "text": "El Tower Bridge en una tarde tranquila junto al Támesis."
+    },
     "porto": {
       "city": "Oporto",
       "text": "El río Duero con la luz de la tarde."
-    }
+    },
+    "edimburgo": {
+      "city": "Edimburgo",
+      "text": "El Monumento a Scott, una torre gótica en medio de la ciudad."
+    },
+    "madrid": {
+      "city": "Madrid",
+      "text": "Un día en el Parque Warner, a las afueras de la ciudad."
+    },
+    "nowTitle": "Ahora",
+    "nowAlt": "Yo con mi familia en un acantilado junto al mar en España",
+    "now": "Hoy vivo en España con mi familia. Ahora los viajes son más tranquilos y más cerca de casa, y son mis favoritos."
   }
 }

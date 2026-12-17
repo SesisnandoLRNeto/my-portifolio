@@ -137,14 +137,17 @@ function buildScene(root) {
   for (const x of [-0.17, 0.17])
     box(head, 0.08, 0.04, 0.02, x, 0.18, 0.262, 0xf59a8a)
   box(head, 0.08, 0.025, 0.02, 0, 0.13, 0.262, 0xa8614f)
-  box(head, 0.7, 0.06, 0.1, 0, 0.72, 0, 0x2a2a33)
+  // headset: one solid piece, band over the hair, arms down to the cups
+  const set = 0x2a2a33
+  box(head, 0.78, 0.07, 0.12, 0, 0.75, 0, set)
   const ring = material(0x5ee7ff, {
     emissive: 0x5ee7ff,
     emissiveIntensity: 1.2
   })
-  for (const x of [-0.33, 0.33]) {
-    box(head, 0.1, 0.22, 0.22, x, 0.32, 0, 0x2a2a33)
-    box(head, 0.02, 0.12, 0.12, x * 1.17, 0.32, 0, ring)
+  for (const x of [-1, 1]) {
+    box(head, 0.06, 0.4, 0.1, x * 0.37, 0.56, 0, set)
+    box(head, 0.1, 0.24, 0.22, x * 0.38, 0.32, 0, set)
+    box(head, 0.02, 0.12, 0.12, x * 0.44, 0.32, 0, ring)
   }
   parts.head = head
   parts.ring = ring
