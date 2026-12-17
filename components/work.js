@@ -24,7 +24,18 @@ export const Title = ({ children, parent = "works" }) => {
 }
 
 export const WorkImage = ({ src, alt }) => (
-  <Image src={src} alt={alt} mb={4} borderRadius="lg" w="full" />
+  <Box
+    w="140px"
+    h="140px"
+    p={4}
+    bg="white"
+    borderRadius="12px"
+    display="flex"
+    alignItems="center"
+    justifyContent="center"
+  >
+    <Image src={src} alt={alt} maxW="100%" maxH="100%" objectFit="contain" />
+  </Box>
 )
 
 export const Meta = ({ children }) => (

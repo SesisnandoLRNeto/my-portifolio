@@ -85,7 +85,7 @@ const WorkPage = ({ id }) => {
           </>
         )}
 
-        <Box mt={8}>
+        <Box mt={8} display="flex" flexWrap="wrap" gap={4} justifyContent="center">
           {work.images.map(image => (
             <WorkImage key={image.src} src={image.src} alt={image.alt} />
           ))}
