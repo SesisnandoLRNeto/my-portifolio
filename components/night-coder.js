@@ -325,15 +325,24 @@ function buildScene(root) {
   const frame = group(g, -1.0, 1.72, -0.9)
   frame.rotation.y = 0.35
   box(frame, 0.54, 0.42, 0.04, 0, 0, 0, 0x8a5a3b)
-  const photo = new THREE.TextureLoader().load("/images/travels/frame.png")
-  photo.colorSpace = THREE.SRGBColorSpace
-  photo.magFilter = THREE.NearestFilter
-  const pic = new THREE.Mesh(
-    new THREE.PlaneGeometry(0.46, 0.34),
-    material(0xffffff, { map: photo })
-  )
-  pic.position.z = 0.021
-  frame.add(pic)
+  // a blocky Colosseum under a blue sky, in the same voxel style as the desk
+  box(frame, 0.46, 0.34, 0.01, 0, 0, 0.022, 0x7fb6e0)
+  box(frame, 0.05, 0.05, 0.01, 0.17, 0.11, 0.03, 0xffd166)
+  box(frame, 0.08, 0.025, 0.01, -0.14, 0.12, 0.03, 0xf4f4f4)
+  box(frame, 0.05, 0.02, 0.01, -0.12, 0.14, 0.03, 0xf4f4f4)
+  box(frame, 0.46, 0.06, 0.015, 0, -0.14, 0.03, 0xc9b38a)
+  const stone = 0xd9a066
+  const arch = 0x6b4428
+  box(frame, 0.34, 0.07, 0.03, 0, -0.075, 0.04, stone)
+  box(frame, 0.32, 0.07, 0.03, 0, -0.005, 0.04, 0xe0ab73)
+  box(frame, 0.24, 0.05, 0.03, -0.04, 0.055, 0.04, stone)
+  box(frame, 0.06, 0.03, 0.03, -0.13, 0.095, 0.04, 0xe0ab73)
+  for (let i = 0; i < 6; i++) {
+    const x = -0.135 + i * 0.054
+    box(frame, 0.026, 0.04, 0.01, x, -0.08, 0.056, arch)
+    box(frame, 0.024, 0.035, 0.01, x, -0.005, 0.056, arch)
+    if (x < 0.06) box(frame, 0.02, 0.02, 0.01, x, 0.055, 0.056, arch)
+  }
   parts.frame = frame
 
   parts.clickable = { laptop, mug, books, cv, lamp, console: consoleG, frame }
