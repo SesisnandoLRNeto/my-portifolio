@@ -86,6 +86,10 @@
         "role": "Contributor Developer",
         "org": "TJAM"
       },
+      "unipds": {
+        "role": "Postgraduate in Applied AI Software Engineering",
+        "org": "UNIPDS"
+      },
       "appen": {
         "role": "Senior Software Engineer — Appen",
         "org": "Novatics"
@@ -587,6 +591,11 @@
       {
         "course": "Professional Master's in Software Engineering",
         "school": "CESAR School",
+        "date": "Present"
+      },
+      {
+        "course": "Applied AI Software Engineering (Postgraduate)",
+        "school": "UNIPDS",
         "date": "Present"
       }
     ],

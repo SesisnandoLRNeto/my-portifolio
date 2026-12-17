@@ -38,6 +38,7 @@ const entries = [
   { key: "ingresse", start: "2024", type: "work" },
   { key: "protexxa", start: "2024", end: "2026", type: "work" },
   { key: "tjam", start: "2025", end: "2026", type: "work" },
+  { key: "unipds", start: "2026", end: "present", type: "edu", current: true },
   { key: "appen", start: "2026", end: "present", type: "work", current: true }
 ]
 

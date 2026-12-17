@@ -86,6 +86,10 @@
         "role": "Desenvolvedor Colaborador",
         "org": "TJAM"
       },
+      "unipds": {
+        "role": "Pós-graduação em Engenharia de Software com IA Aplicada",
+        "org": "UNIPDS"
+      },
       "appen": {
         "role": "Engenheiro de Software Sênior — Appen",
         "org": "Novatics"
@@ -587,6 +591,11 @@
       {
         "course": "Mestrado Profissional em Engenharia de Software",
         "school": "CESAR School",
+        "date": "Em andamento"
+      },
+      {
+        "course": "Pós-graduação em Engenharia de Software com IA Aplicada",
+        "school": "UNIPDS",
         "date": "Em andamento"
       }
     ],
