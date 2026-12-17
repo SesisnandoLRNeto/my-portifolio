@@ -28,16 +28,28 @@ export const GridItem = ({ children, href, title, thumbnail }) => (
 )
 
 export const WorkGridItem = ({ children, id, title, thumbnail }) => (
-  <Box w="100%" h="100%" align="center" style={{ alignContent: "center" }}>
+  <Box w="100%" h="100%" align="center">
     <LinkBox as={NextLink} href={`/works/${id}`} cursor="pointer">
-      <Image
-        src={thumbnail}
-        alt={title}
-        className="grid-item-thumbnail"
-        placeholder="blur"
-        width={200}
-        height={200}
-      />
+      {/* Same square tile for every logo, whatever its own shape */}
+      <Box
+        w="100%"
+        maxW="200px"
+        aspectRatio={1}
+        p={4}
+        bg="white"
+        borderRadius="12px"
+        overflow="hidden"
+        display="flex"
+        alignItems="center"
+        justifyContent="center"
+      >
+        <Image
+          src={thumbnail}
+          alt={title}
+          placeholder="blur"
+          style={{ width: "100%", height: "100%", objectFit: "contain" }}
+        />
+      </Box>
       <LinkOverlay as="span">
         <Text mt={2} fontSize={20}>
           {title}

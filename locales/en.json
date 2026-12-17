@@ -30,7 +30,7 @@
     "cvButton": "Download my CV",
     "bioTitle": "Bio",
     "loveTitle": "I ♥",
-    "love": "When I'm not coding, I love diving into the world of heavy metal, playing guitar, exploring new technologies using AI and enjoying RPG and Board Games with friends.",
+    "love": "When I'm not coding, I love diving into the world of heavy metal, playing guitar, exploring new technologies using AI, enjoying RPG and Board Games with friends, and exploring new places and historical sites around the world.",
     "onTheWebTitle": "On the page",
     "present": "Present",
     "legend": {
@@ -639,7 +639,8 @@
   "desk": {
     "gameSoon": "Game: coming soon",
     "play": "Play",
-    "alt": "A developer typing at a desk at night. Point at the laptop, mug, books, papers, lamp or game console to open works, projects, posts, the CV, switch the theme, or play. Drag to turn the desk around."
+    "alt": "A developer typing at a desk at night. Point at the laptop, mug, books, papers, lamp, game console or the photo frame to open works, projects, posts, the CV, switch the theme, play, or see my travels. Drag to turn the desk around.",
+    "travels": "Travels"
   },
   "play": {
     "title": "Desk dungeon",
@@ -656,5 +657,27 @@
     "empty": "No scores yet. Be the first.",
     "local": "Scores are saved only in this browser.",
     "controls": "Move: arrows or WASD. Attack: Space or J."
+  },
+  "travels": {
+    "title": "Places I've been",
+    "intro": "This page is a bit more personal. My work in software gave me something I don't take for granted: the chance to save up and see places I used to know only from pictures. In 2023 I spent three weeks in Europe with two friends, walking through cities full of history. Here are a few photos from that trip.",
+    "heroAlt": "Me at a viewpoint over Lisbon",
+    "heroCaption": "Lisbon, May 2023",
+    "lisboa": {
+      "city": "Lisbon",
+      "text": "Where the trip started and ended. The 25 de Abril bridge, seen from Cristo Rei."
+    },
+    "londres": {
+      "city": "London",
+      "text": "Tower Bridge on a calm evening by the Thames."
+    },
+    "roma": {
+      "city": "Rome",
+      "text": "The Colosseum, almost 2,000 years old and still standing."
+    },
+    "porto": {
+      "city": "Porto",
+      "text": "The Douro river in the evening light."
+    }
   }
 }

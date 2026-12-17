@@ -30,7 +30,7 @@
     "cvButton": "Descargar mi CV",
     "bioTitle": "Trayectoria",
     "loveTitle": "Me ♥",
-    "love": "Cuando no estoy programando, me encanta sumergirme en el heavy metal, tocar la guitarra, explorar nuevas tecnologías con IA y jugar juegos de rol y de mesa con amigos.",
+    "love": "Cuando no estoy programando, me encanta sumergirme en el heavy metal, tocar la guitarra, explorar nuevas tecnologías con IA, jugar juegos de rol y de mesa con amigos y conocer nuevos lugares y sitios históricos por el mundo.",
     "onTheWebTitle": "En la web",
     "present": "Actual",
     "legend": {
@@ -639,7 +639,8 @@
   "desk": {
     "gameSoon": "Juego: muy pronto",
     "play": "Jugar",
-    "alt": "Un desarrollador escribiendo en un escritorio de noche. Apunta al portátil, la taza, los libros, los papeles, la lámpara o la consola para abrir experiencia, proyectos, artículos, el CV, cambiar el tema o jugar. Arrastra para girar el escritorio."
+    "alt": "Un desarrollador escribiendo en un escritorio de noche. Apunta al portátil, la taza, los libros, los papeles, la lámpara, la consola o el cuadro con la foto para abrir experiencia, proyectos, artículos, el CV, cambiar el tema, jugar o ver mis viajes. Arrastra para girar el escritorio.",
+    "travels": "Viajes"
   },
   "play": {
     "title": "Mazmorra del escritorio",
@@ -656,5 +657,27 @@
     "empty": "Aún no hay puntuaciones. Sé el primero.",
     "local": "Las puntuaciones se guardan solo en este navegador.",
     "controls": "Mover: flechas o WASD. Atacar: Espacio o J."
+  },
+  "travels": {
+    "title": "Lugares donde he estado",
+    "intro": "Esta página es un poco más personal. Mi trabajo en software me dio algo que no doy por sentado: la oportunidad de ahorrar y conocer lugares que antes solo conocía por fotos. En 2023 pasé tres semanas en Europa con dos amigos, recorriendo ciudades llenas de historia. Aquí hay algunas fotos de ese viaje.",
+    "heroAlt": "Yo en un mirador sobre Lisboa",
+    "heroCaption": "Lisboa, mayo de 2023",
+    "lisboa": {
+      "city": "Lisboa",
+      "text": "Donde empezó y terminó el viaje. El puente 25 de Abril, visto desde el Cristo Rei."
+    },
+    "londres": {
+      "city": "Londres",
+      "text": "El Tower Bridge en una tarde tranquila junto al Támesis."
+    },
+    "roma": {
+      "city": "Roma",
+      "text": "El Coliseo, con casi 2.000 años y todavía en pie."
+    },
+    "porto": {
+      "city": "Oporto",
+      "text": "El río Duero con la luz de la tarde."
+    }
   }
 }

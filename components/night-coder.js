@@ -7,7 +7,8 @@ import { useT, cvHref } from "../libs/i18n"
 // The figure on the home page, built in code (no model file): a developer at a
 // desk at night. The objects on the desk light up under the cursor and open a
 // page: laptop -> works, mug -> projects, books -> posts, papers -> CV,
-// lamp -> light or dark theme, game console -> the game (soon).
+// lamp -> light or dark theme, game console -> the game, the photo frame
+// floating behind him -> travels.
 
 const HIGHLIGHT = new THREE.Color(0xffd400)
 
@@ -85,7 +86,7 @@ function buildScene(root) {
   const hoodie = 0x34466e
   const pants = 0x22262e
   const skin = 0xf0c4a0
-  const hair = 0x1f1c22
+  const hair = 0x2e2019
   box(g, 0.5, 0.2, 0.45, 0, 0.63, -0.33, pants)
   for (const x of [-0.13, 0.13]) {
     box(g, 0.2, 0.18, 0.46, x, 0.63, -0.06, pants)
@@ -101,19 +102,33 @@ function buildScene(root) {
   // head
   const head = group(torso, 0, 0.62, 0.02)
   box(head, 0.56, 0.52, 0.52, 0, 0.28, 0, skin)
-  // hair: a full, messy top that pushes up around the headphone band
-  box(head, 0.64, 0.22, 0.62, 0, 0.6, -0.02, hair)
-  box(head, 0.66, 0.2, 0.6, 0, 0.8, -0.03, hair)
-  box(head, 0.2, 0.14, 0.22, -0.2, 0.94, 0.06, hair)
-  box(head, 0.22, 0.17, 0.24, 0.04, 0.95, -0.06, hair)
-  box(head, 0.18, 0.12, 0.2, 0.22, 0.92, 0.1, hair)
-  box(head, 0.16, 0.1, 0.18, -0.06, 0.92, -0.24, hair)
-  box(head, 0.64, 0.56, 0.16, 0, 0.32, -0.25, hair)
-  box(head, 0.12, 0.44, 0.52, -0.31, 0.36, -0.02, hair)
-  box(head, 0.12, 0.44, 0.52, 0.31, 0.36, -0.02, hair)
-  box(head, 0.2, 0.2, 0.1, -0.18, 0.44, 0.27, hair)
-  box(head, 0.18, 0.15, 0.1, 0.01, 0.47, 0.27, hair)
-  box(head, 0.18, 0.19, 0.1, 0.19, 0.45, 0.27, hair)
+  // hair: shoulder length and wavy, parted in the middle, falling to the
+  // jaw at the sides and to the neck at the back
+  box(head, 0.62, 0.2, 0.6, 0, 0.62, -0.02, hair)
+  box(head, 0.24, 0.08, 0.26, -0.15, 0.75, -0.02, hair)
+  box(head, 0.22, 0.07, 0.24, 0.14, 0.74, -0.1, hair)
+  box(head, 0.24, 0.16, 0.08, -0.17, 0.5, 0.27, hair)
+  box(head, 0.22, 0.13, 0.08, 0.18, 0.52, 0.27, hair)
+  box(head, 0.64, 0.72, 0.16, 0, 0.3, -0.25, hair)
+  for (const x of [-1, 1]) {
+    box(head, 0.08, 0.64, 0.3, x * 0.3, 0.27, -0.1, hair)
+    box(head, 0.1, 0.52, 0.12, x * 0.3, 0.24, 0.2, hair)
+    box(head, 0.13, 0.1, 0.14, x * 0.31, -0.01, 0.17, hair)
+    box(head, 0.2, 0.1, 0.14, x * 0.18, -0.07, -0.26, hair)
+    // waves: the ends curl out at different heights
+    box(head, 0.06, 0.18, 0.2, x * 0.36, x > 0 ? 0.1 : 0.04, -0.14, hair)
+    box(head, 0.08, 0.12, 0.1, x * 0.34, x > 0 ? -0.06 : -0.1, 0.05, hair)
+    box(head, 0.14, 0.08, 0.1, x * 0.27, -0.13, -0.24, hair)
+  }
+  // glasses: thin round-ish frames around the eyes
+  const rim = 0x14141a
+  for (const x of [-0.12, 0.12]) {
+    box(head, 0.17, 0.018, 0.012, x, 0.345, 0.272, rim)
+    box(head, 0.17, 0.018, 0.012, x, 0.195, 0.272, rim)
+    box(head, 0.018, 0.15, 0.012, x - 0.085, 0.27, 0.272, rim)
+    box(head, 0.018, 0.15, 0.012, x + 0.085, 0.27, 0.272, rim)
+  }
+  box(head, 0.07, 0.018, 0.012, 0, 0.3, 0.272, rim)
   parts.eyes = [-0.12, 0.12].map(x =>
     box(head, 0.08, 0.11, 0.02, x, 0.27, 0.265, 0x1b1b24)
   )
@@ -301,7 +316,22 @@ function buildScene(root) {
     return p
   })
 
-  parts.clickable = { laptop, mug, books, cv, lamp, console: consoleG }
+  // a travel photo floating on the wall behind him: opens the travels page
+  const frame = group(g, -1.0, 1.72, -0.9)
+  frame.rotation.y = 0.35
+  box(frame, 0.54, 0.42, 0.04, 0, 0, 0, 0x8a5a3b)
+  const photo = new THREE.TextureLoader().load("/images/travels/frame.png")
+  photo.colorSpace = THREE.SRGBColorSpace
+  photo.magFilter = THREE.NearestFilter
+  const pic = new THREE.Mesh(
+    new THREE.PlaneGeometry(0.46, 0.34),
+    material(0xffffff, { map: photo })
+  )
+  pic.position.z = 0.021
+  frame.add(pic)
+  parts.frame = frame
+
+  parts.clickable = { laptop, mug, books, cv, lamp, console: consoleG, frame }
   return parts
 }
 
@@ -344,7 +374,8 @@ const NightCoder = () => {
       run: () => window.open(cvHref(locale), "_blank", "noopener")
     },
     lamp: { label: t("nav.toggleTheme"), run: toggleColorMode },
-    console: { label: t("desk.play"), run: () => router.push("/play") }
+    console: { label: t("desk.play"), run: () => router.push("/play") },
+    frame: { label: t("desk.travels"), run: () => router.push("/travels") }
   }
   live.current.dark = colorMode === "dark"
 
@@ -564,6 +595,7 @@ const NightCoder = () => {
         p.scale.setScalar(1 + k * 1.2)
       })
       parts.leaves.forEach((p, i) => (p.rotation.z = Math.sin(time * 1.3 + i) * 0.08))
+      parts.frame.position.y = 1.72 + Math.sin(time * 1.1) * 0.03
       renderer.render(scene, cam)
     }
     loop()
