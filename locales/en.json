@@ -94,6 +94,16 @@
         "role": "Senior Software Engineer — Appen",
         "org": "Novatics"
       }
+    },
+    "bio": {
+      "years": "years building software",
+      "senior": "since 2023",
+      "now": "Now",
+      "details": "See details",
+      "showAll": "See full history",
+      "hideAll": "Hide full history",
+      "stackTitle": "Main stack",
+      "seniorValue": "Senior"
     }
   },
   "works": {
